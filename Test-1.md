@@ -1,3 +1,3 @@
 Welcome to the jsonix wiki!
 
-[[include:Test 2]]
+[[include:https://github.com/highsource/jsonix/wiki/Test-2]]
