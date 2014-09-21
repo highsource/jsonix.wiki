@@ -1,1 +1,1 @@
-[[Test 2]]
+[[include:Test 2]]
