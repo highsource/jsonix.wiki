@@ -1,7 +1,5 @@
 ## Modules
 
-[Modules]
-
 Jsonix module is essentially just a simple JavaScript object which declares a set of XML/object mappings.
 
 ```
