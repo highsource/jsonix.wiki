@@ -290,7 +290,7 @@ Basically, Jsonix mappings is a JavaScript object which describes how XML constr
 
 As we've seen above, Jsonix needs XML/object mappings to operate. These mappings can be created manually, they are just simple JavaScript programs which use Jsonix API.
 
-There is, however, another possibility for creating Jsonix mappings: you can generate them automatically from an XML Schema. Jsonix provides a schema compiler which take an XML Schema as input and generates Jsonix mappings for it. So instead of writing PO.js per hand you can generate it from an XML Schema (po.xsd) using the Jsonix schema compiler:
+There is, however, another possibility for creating Jsonix mappings: you can generate them automatically from an XML Schema. Jsonix provides a *schema compiler* which take an XML Schema as input and generates Jsonix mappings for it. So instead of writing `PO.js` per hand you can generate it from an XML Schema (`po.xsd`) using the Jsonix schema compiler:
 
 ```java
   -jar jsonix-schema-compiler-full-<VERSION>.jar // Run executable Java archieve
@@ -299,3 +299,4 @@ There is, however, another possibility for creating Jsonix mappings: you can gen
   purchaseorder.xsd // Schema```
 
 You can [[download|Downloads]] the complete example.
+
