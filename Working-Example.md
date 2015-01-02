@@ -40,6 +40,7 @@ Here's an example of XML for this schema:
     </item>
   </items>
 </purchaseOrder>
+
 ```
 
 ## Usage example
@@ -70,6 +71,7 @@ function (unmarshalled) {
     console.log(unmarshalled.value.shipTo.name); // Alice Smith
     console.log(unmarshalled.value.items.item[1].productName); // Baby Monitor
 });
+
 ```
 
 The callback function will receive the result of the unmarshalling in a form of a JavaScript object. Here's how it would look like in JavaScript:
@@ -115,6 +117,7 @@ The callback function will receive the result of the unmarshalling in a form of 
         }
     }
 }
+
 ```
 
 Here's how marshalling of a JavaScript object into XML would look like:
@@ -151,6 +154,7 @@ var doc = marshaller.marshalDocument({
         }, // ...
     }
 });
+
 ```
 
 Try it online in a [fiddle](http://jsfiddle.net/lexi/LP3DC/).
@@ -282,6 +286,7 @@ var PO = {
 if (typeof require === 'function') {
   module.exports.PO = PO;
 }
+
 ```
 
 Basically, Jsonix mappings is a JavaScript object which describes how XML constructs (simple and complex types, elements, attributes) should be represented in object form. From the other hand, Jsonix mappings define the target object structure: objects, properties, their types and cardinalities. XML/object mappings are required to guarantee strongly-structured and strongly-typed mapping.
@@ -296,7 +301,8 @@ There is, however, another possibility for creating Jsonix mappings: you can gen
   -jar jsonix-schema-compiler-full-<VERSION>.jar // Run executable Java archieve
   -d mappings // Target directory
   -p PO // Package/Module name
-  purchaseorder.xsd // Schema```
+  purchaseorder.xsd // Schema
+```
 
 You can [[download|Downloads]] the complete example.
 
