@@ -1,6 +1,7 @@
 # Mapping XML to JavaScript Objects
 
-Jsonix needs XML/object mappings to operate. These mappings can be created manually or generated from an XML Schema. Either way, they are just simple JavaScript objects which define how XML should be mapped to properties of objects and vice versa. This sections explains concepts of these mappings and describes how to create them.
+Jsonix needs XML/object mappings to operate. These mappings can be created manually or generated from an XML Schema. Either way, they are just simple JavaScript objects which define how XML should be mapped to properties of objects and vice versa.  
+ This sections explains concepts of these mappings and describes how to create them.
 
 ## Basic concepts
 
@@ -38,10 +39,11 @@ See the [Fiddle](http://jsfiddle.net/lexi/9yG7b/) for this example.
 
 Now we can enumerate basic components of Jsonix mappings:
 
-* [[Modules]]
-* [[Types]] and [[Properties]]
-* [[Element declarations]]
+* [](#modules)
+* [](#types) and [](#properties)
+* [](#element-declarations)
 
 These components will be described in the following sections.
+
 
 
