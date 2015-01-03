@@ -20,9 +20,6 @@ Jsonix supports most simple types defined in the XML Schema. These types are cal
 
 [![](type-hierarchy.gif)](http://www.w3.org/TR/xmlschema-2/#built-in-datatypes)
 
-
-
-
 To support this hierarchy, Jsonix declares an individual JavaScript class for each of these types. Each of the classes also has a pre-instantiated instance (ex. `Jsonix.Schema.XSD.String.INSTANCE`) which can be reference by name (ex. `String`). Below is the type mapping table:
 
 |XML Schema Type|Jsonix JavaScript Class|Jsonix Type Name|
