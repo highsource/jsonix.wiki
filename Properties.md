@@ -1205,9 +1205,9 @@ Below is the correspondence between `xs:any` processing types and `allowTypedObj
 
 | Processing type |`allowTypedObject`|`allowDom`|
 |-----------------|------------------|----------|
-| lax              |||
-| strict           |||
-| skip             |||
+| lax              |+|+|
+| strict           |+|-|
+| skip             |-|+|
 
 Usage constraints:
 
@@ -1297,3 +1297,4 @@ Since we have declared global elements `string` and `value` in our module, these
 ```
 
 [Fiddle](http://jsfiddle.net/lexi/F2Hj6/).
+
