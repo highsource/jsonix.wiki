@@ -208,7 +208,7 @@ Example of an array definition:
 
 [Fiddle](http://jsfiddle.net/lexi/ksyehopx/).
 
-In case on an array definition you list individual values. If you provide a string as a value, this value will first get parsed with the enum's base type info. In the example above,Â \`'2'`Â \will be parsed to the integerÂ \`2`.
+In case on an array definition you list individual values. If you provide a string as a value, this value will first get parsed with the enum's base type info. In the example above, `'2'` will be parsed to the integer `2`.
 
 Example of an object definition:
 
@@ -227,7 +227,7 @@ Example of an object definition:
 
 [Fiddle](http://jsfiddle.net/lexi/phmxp7eu/).
 
-In case of an object definition you define key/value pairs. When unmarshalling, you'll get your key (string) as the result. For instance, if you unmarshalÂ \`2` with the type above, you'll getÂ \`two` (string) as value. As with arrays, if you provide a string value, it will first get parsed with enum's base type.
+In case of an object definition you define key/value pairs. When unmarshalling, you'll get your key (string) as the result. For instance, if you unmarshal `2` with the type above, you'll get `two` (string) as value. As with arrays, if you provide a string value, it will first get parsed with enum's base type.
 
 #### Defining custom simple types
 
@@ -474,3 +474,4 @@ turns into:
 #### Defining complex types by restriction
 
 Definition of complex types by restriction is not supported.
+
