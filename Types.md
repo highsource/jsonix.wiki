@@ -1,5 +1,7 @@
 ## Types
 
+[features](Features)
+
 A concept of *type* is a central concept in Jsonix mappings. Element declarations map XML elements onto types; most of the properties have a target type and so on.
 
 Jsonix distinguished two categories of types: [simple types](#simple-types) and [[complex|#complex-types]] types. The difference between them is that complex types contain [[properties|#properties]] whereas simple types don't.
