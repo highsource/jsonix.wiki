@@ -28,8 +28,7 @@ The following sections list compact names corresponding to the full names as wel
 |----|------------|-------------|-----------|
 |`defaultElementNamespaceURI`|`dens`|`defaultElementNamespaceURI`of the module|Default namespace URI for elements|
 |`defaultAttributeNamespaceURI`|`dans`|`defaultAttributeNamespaceURI`of the module|Default namespace URI for attributes|
-|`elementName`|`en`||Name of the element, may be string or a qualified name  
-If it is a string, the qualified name will be formed using the `defaultElementNamespaceURI`|
+|`elementName`|`en`||Name of the element, may be string or a qualified name. If it is a string, the qualified name will be formed using the `defaultElementNamespaceURI`|
 |`typeInfo`|`ti`|`'String'`|Type of the element|
 |`substitutionHead`|`sh`|`null`|Substitution head of the element|
 |`scope`|`sc`|`null`|Scope of the element|
@@ -49,9 +48,7 @@ If it is a string, the qualified name will be formed using the `defaultElementNa
 
 |Name|Compact name|Default value|Description|
 |----|------------|-------------|-----------|
-|`baseTypeInfo  
-`|`bti  
-`|`'String'`|Type of the list items|
+|`baseTypeInfo`|`bti`|`'String'`|Type of the list items|
 |`separator`|`s`|`' '`|Separator of the list items|
 
 #### Enum
