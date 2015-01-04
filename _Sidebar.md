@@ -9,7 +9,7 @@
     * [[Types]]
     * [[Properties]]
     * [[Compact Naming]]
-  * [[Using Jsonix in Your JavaScript Programm]]
+  * [[Using Jsonix in Your JavaScript Program]]
     * [[Using Jsonix in Web Pages]]
       * [[Using Jsonix with Browserify]]
       * [[Using Jsonix with RequireJS]]
