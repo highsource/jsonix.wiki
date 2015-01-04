@@ -1,6 +1,6 @@
 ## Types
 
-[features](Features#a)
+[features](Working example#a)
 
 A concept of *type* is a central concept in Jsonix mappings. Element declarations map XML elements onto types; most of the properties have a target type and so on.
 
