@@ -2,7 +2,7 @@
 
 > Take a look at [this question](http://stackoverflow.com/questions/3819192/is-there-a-javascript-api-for-xml-binding-analog-to-jaxb-for-java) on Stackoverflow which incepted the development of Jsonix.
 
-Jsonix (JSON interfaces for XML) is a JavaScript library which allows you to convert between XML and JSON structures.
+*Jsonix* (JSON interfaces for XML) is a JavaScript library which allows you to convert between XML and JSON structures.
 
 With Jsonix you can parse XML into JavaScript objects (this process is called *unmarshalling*) or serialize JavaScript objects in XML form (this is called *marshalling*). 
 
