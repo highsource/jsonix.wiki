@@ -25,5 +25,5 @@ Jsonix is inspired by and based on [JAXB](https://jaxb.dev.java.net/) which is a
 
 Jsonix mappings are heavily influenced by [JAXB annotations](http://download.oracle.com/javaee/5/api/javax/xml/bind/annotation/package-summary.html). 
 
-Jsonix schema compiler is based on XJC, schema compiler from the [JAXB Reference Implementation](https://jaxb.dev.java.net/).
+Jsonix schema compiler is based on XJC, schema compiler from the [JAXB Reference Implementation](https://jaxb.java.net/).
 
