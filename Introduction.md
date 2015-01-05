@@ -6,7 +6,7 @@ Jsonix (JSON interfaces for XML) is a JavaScript library which allows you to con
 
 With Jsonix you can parse XML into JavaScript objects (this process is called *unmarshalling*) or serialize JavaScript objects in XML form (this is called *marshalling*). 
 
-These conversions are based on simple XML/JSON mappings which can be [[written manually|Mapping XML to JavaScript Objects]] or generated from an XML Schema.
+These conversions are based on simple XML/JSON mappings which can be [[written manually|Mapping XML to JavaScript Objects]] or [[generated from an XML Schema automatically|Generating Mappings from XML Schemas]].
 
 Strictly speaking, Jsonix works with JavaScript objects, which are not limited to JSON. But for the sake of simplicity we'll use *JSON* to denote these "plain old simple JavaScript objects".
 
