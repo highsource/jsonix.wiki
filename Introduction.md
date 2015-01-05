@@ -1,6 +1,6 @@
 # Introduction
 
-Take a look at [this question](http://stackoverflow.com/questions/3819192/is-there-a-javascript-api-for-xml-binding-analog-to-jaxb-for-java) on Stackoverflow which incepted the development of Jsonix.
+> Take a look at [this question](http://stackoverflow.com/questions/3819192/is-there-a-javascript-api-for-xml-binding-analog-to-jaxb-for-java) on Stackoverflow which incepted the development of Jsonix.
 
 Jsonix (JSON interfaces for XML) is a JavaScript library which allows you to convert between XML and JSON structures.
 
