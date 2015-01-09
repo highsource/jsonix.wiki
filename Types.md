@@ -274,6 +274,8 @@ var MyModule = {
 
 [Fiddle](http://jsfiddle.net/lexi/hDLKF).
 
+You can also override built-in types by registering an own type with the same name. For instance, if you register a type with `name:'DateTime'`, this will override the default `DateTime` type. See [this issue](Issue #48) for example.
+
 ### Complex types
 
 Complex type has a name and contains a number of properties.
@@ -474,4 +476,3 @@ turns into:
 #### Defining complex types by restriction
 
 Definition of complex types by restriction is not supported.
-
