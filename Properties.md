@@ -5,26 +5,17 @@ Properties define contents of a complex type. From one hand, they configure the 
 Jsonix allows you to map character content, attributes and elements using following property types:
 
 * Character content
-	
   * [Value property](#value-property)
-
-
 * Attributes
-	
   * [Attribute property](#attribute-property)
   * [Any attribute property](#any-attribute-property)
-
-
 * Elements
-	
   * [Element property](#element-property)
   * [Elements property](#elements-property)
   * [Element map property](#element-map-property)
   * [Element reference property](#element-reference-property)
   * [Element references property](#element-references-property)
   * [Any element property](#any-element-property)
-
-
 
 ### Basic property characteristics
 
