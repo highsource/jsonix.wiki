@@ -9,6 +9,8 @@
     * [[Types]]
     * [[Properties]]
     * [[Compact Naming]]
+  * Tips and Tricks
+    * [[Using strings instead of qualified names]]
   * [[Using Jsonix in Your JavaScript Program]]
     * [[Using Jsonix in Web Pages]]
       * [[Using Jsonix with Browserify]]
