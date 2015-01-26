@@ -6,23 +6,23 @@ Jsonix allows you to map character content, attributes and elements using follow
 
 * Character content
 	
-  * [#Value property](#value-property)
+  * [Value property](#value-property)
 
 
 * Attributes
 	
-  * [#Attribute property](#attribute-property)
-  * [#Any attribute property](#any-attribute-property)
+  * [Attribute property](#attribute-property)
+  * [Any attribute property](#any-attribute-property)
 
 
 * Elements
 	
-  * [#Element property](#element-property)
-  * [#Elements property](#elements-property)
-  * [#Element map property](#element-map-property)
-  * [#Element reference property](#element-reference-property)
-  * [#Element references property](#element-references-property)
-  * [#Any element property](#any-element-property)
+  * [Element property](#element-property)
+  * [Elements property](#elements-property)
+  * [Element map property](#element-map-property)
+  * [Element reference property](#element-reference-property)
+  * [Element references property](#element-references-property)
+  * [Any element property](#any-element-property)
 
 
 
