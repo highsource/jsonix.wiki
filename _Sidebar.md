@@ -10,6 +10,7 @@
     * [[Properties]]
     * [[Compact Naming]]
   * Tips and Tricks
+    * [[Configuring Namespace Prefixes]]
     * [[Using strings instead of qualified names]]
   * [[Using Jsonix in Your JavaScript Program]]
     * [[Using Jsonix in Web Pages]]
