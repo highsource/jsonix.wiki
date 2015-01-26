@@ -11,7 +11,7 @@
     * [[Compact Naming]]
   * Tips and Tricks
     * [[Configuring Namespace Prefixes]]
-    * [[Using strings instead of qualified names]]
+    * [[Qualified Names]]
   * [[Using Jsonix in Your JavaScript Program]]
     * [[Using Jsonix in Web Pages]]
       * [[Using Jsonix with Browserify]]
