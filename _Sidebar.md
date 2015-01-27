@@ -12,7 +12,7 @@
   * Tips and Tricks
     * [[Configuring Namespace Prefixes]]
     * [[Qualified Names]]
-    * [[Simpler Structures]]
+    * [[Simplified Structures]]
   * [[Using Jsonix in Your JavaScript Program]]
     * [[Using Jsonix in Web Pages]]
       * [[Using Jsonix with Browserify]]
