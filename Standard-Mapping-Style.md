@@ -110,7 +110,7 @@ TODO
 XML:
 
 ```xml
-TODO
+<element><element>one</element><elements>two</elements><elements>three</elements><item>four five</item><items>six seven</items><items>eight nine</items></element>
 ```
 
 JS:
@@ -130,7 +130,7 @@ TODO
 XML:
 
 ```xml
-TODO
+<elements><string>one</string><integer>2</integer><integer>3</integer><string>four</string></elements>
 ```
 
 JS:
@@ -170,7 +170,7 @@ TODO
 XML:
 
 ```xml
-TODO
+<elementRef><base><alpha>one</alpha><beta>2</beta></base></elementRef>
 ```
 
 JS:
@@ -190,7 +190,7 @@ TODO
 XML:
 
 ```xml
-TODO
+<elementRefs><alpha>one</alpha><beta>2</beta></elementRefs>
 ```
 
 JS:
@@ -210,7 +210,7 @@ TODO
 XML:
 
 ```xml
-TODO
+<anyElementLax><string>test</string></anyElementLax>
 ```
 
 JS:
