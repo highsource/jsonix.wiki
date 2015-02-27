@@ -1,6 +1,6 @@
-# Standard Mapping Style
+# Simplified Mapping Style
 
-Simplified [[mapping style|Mapping Styles]] differs from the [[standard mapping style]] ...
+Simplified [[mapping style|Mapping Styles]] differs from the [[standard mapping style]] in the way the root element and element references are mapped. Instead of using `{ name : <elementName>, value: <elementValue> }`, simplified mapping style just does `{ <elementName> : <elementValue> }`. Whereas the `<elementName>` is made string using the namespace prefix mapping.
 
 * [Root element](#root-element)
 * Elements
