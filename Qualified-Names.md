@@ -17,7 +17,11 @@ The `prefix` and `namespaceURI` are optional.
 
 You can also use compact naming:
 
+
+|a|b|c|
+
 ||Standard naming||Compact naming||
+
 |localPart|lp|
 |prefix|p|
 |namespaceURI|ns|
