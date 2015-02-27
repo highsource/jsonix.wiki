@@ -31,7 +31,10 @@ JS:
 ```javascript
 {
 	name : { localPart : "value", namespaceURI : "", prefix : "" },
-	value : ...
+	value : {
+		value : "test",
+		attribute : "check"
+	}
 }
 
 ```
