@@ -120,9 +120,103 @@ JS:
 ```javascript
 TODO
 ```
+
 ## Elements property
+
+Fragment of the mapping:
+
+```javascript
+TODO
+```
+
+XML:
+
+```xml
+TODO
+```
+
+JS:
+
+```javascript
+TODO
+```
+
 ## Element map property
+
+Fragment of the mapping:
+
+```javascript
+TODO
+```
+
+XML:
+
+```xml
+TODO
+```
+
+JS:
+
+```javascript
+TODO
+```
+
 ## Element reference property
+
+Fragment of the mapping:
+
+```javascript
+TODO
+```
+
+XML:
+
+```xml
+TODO
+```
+
+JS:
+
+```javascript
+TODO
+```
+
 ## Element references property
+
+Fragment of the mapping:
+
+```javascript
+TODO
+```
+
+XML:
+
+```xml
+TODO
+```
+
+JS:
+
+```javascript
+TODO
+```
+
 ## Any element property
-# Enum
+
+Fragment of the mapping:
+
+```javascript
+TODO
+```
+
+XML:
+
+```xml
+TODO
+```
+
+JS:
+
+```javascript
+TODO
+```
