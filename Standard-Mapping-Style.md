@@ -36,7 +36,6 @@ JS:
 		attribute : "check"
 	}
 }
-
 ```
 
 # Character content
@@ -67,6 +66,7 @@ JS:
 {
 	value : "test"
 }
+```
 
 # Attributes
 

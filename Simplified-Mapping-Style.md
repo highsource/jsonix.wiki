@@ -1,0 +1,135 @@
+# Standard Mapping Style
+
+Simplified mapping style ...
+
+* [Root element](#root-element)
+* Elements
+  * [Element reference property](#element-reference-property)
+  * [Element references property](#element-references-property)
+  * [Any element property](#any-element-property)
+
+# Root element
+
+Example.
+
+XML:
+
+```xml
+<value attribute="check">test</value>
+```
+
+JS:
+
+```javascript
+{
+	value : {
+		value : "test",
+		attribute : "check"
+	}
+}
+```
+
+# Elements
+
+## Element reference property
+
+Fragment of the mapping:
+
+```javascript
+{
+	name: 'base',
+	collection: true,
+	elementName: 'base',
+	typeInfo: 'Zero.BaseType',
+	type: 'elementRef'
+}
+```
+
+XML:
+
+```xml
+<elementRef><base><alpha>one</alpha><beta>2</beta></base></elementRef>
+```
+
+JS:
+
+```javascript
+{
+	base : [ {
+		base : {
+			alpha : "one",
+			beta : [ 2 ]
+		}
+	} ]
+}
+```
+
+## Element references property
+
+Fragment of the mapping:
+
+```javascript
+{
+	name: 'alphaOrBeta',
+	collection: true,
+	elementTypeInfos: [{
+		elementName: 'beta',
+		typeInfo: 'Zero.ValueType'
+	}, {
+		elementName: 'alpha',
+		typeInfo: 'Zero.ValueType'
+	}],
+	type: 'elementRefs'
+}
+```
+
+XML:
+
+```xml
+<elementRefs><alpha>one</alpha><beta>2</beta></elementRefs>
+```
+
+JS:
+
+```javascript
+{
+	alphaOrBeta : [ {
+		alpha : {
+			value : "one"
+		}
+	}, {
+		beta : {
+			value : "2"
+		}
+	} ]
+}
+```
+
+## Any element property
+
+Fragment of the mapping:
+
+```javascript
+{
+	name: 'any',
+	domAllowed: true,
+	typedObjectAllowed: true,
+	type: 'anyElement'
+}
+```
+
+XML:
+
+```xml
+<anyElementLax><string>test</string></anyElementLax>
+```
+
+JS:
+
+```javascript
+{
+	any : {
+		string : "test"
+	}
+}
+```
