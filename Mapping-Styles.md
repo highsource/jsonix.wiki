@@ -27,7 +27,9 @@ Currently Jsonix supports two mapping styles:
 
 You can select the mapping style using the `mappingStyle` option passed to the context:
 
+```javascript
 // Create a Jsonix context
 var context = new Jsonix.Context(mappings, {
     mappingStyle : 'simplified'
 });
+```
