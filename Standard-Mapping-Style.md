@@ -130,7 +130,7 @@ TODO
 XML:
 
 ```xml
-<elements><string>one</string><integer>2</integer><integer>3</integer><string>four</string></elements>
+<elements><string>one</string><integer>2</integer></elements>
 ```
 
 JS:
