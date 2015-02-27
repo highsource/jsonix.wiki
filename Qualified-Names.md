@@ -1,4 +1,4 @@
-In certain cases Jsonix structures have to use qualified names (QNames for short). There are two cases for this:
+In certain cases Jsonix structures have to use qualified names (*QNames* for short). There are mainly two cases for this:
 
 * On the root or top-level object
 * In [[element reference|Properties#element reference property]] or [[references|Properties#element references property]] properties
