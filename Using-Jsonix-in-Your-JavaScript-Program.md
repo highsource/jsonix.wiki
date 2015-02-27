@@ -126,7 +126,7 @@ Unlike the context itself, marshaller and unmarshallers *neither* thread-safe *n
 
 `namespacePrefixes` is a map of namespace/prefix pairs. During marshalling they will be eagerly declared on the root element and then used to determine prefix for qualified element names (if the name itself does not provide one).
 
-See [Configuring Namespace Prefixes] for more information.
+See [[Configuring Namespace Prefixes]] for more information.
 
 ### Marshalling
 
