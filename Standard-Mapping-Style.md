@@ -110,7 +110,7 @@ TODO
 XML:
 
 ```xml
-<element><element>one</element><elements>two</elements><elements>three</elements><item>four five</item><items>six seven</items><items>eight nine</items></element>
+<element><element>one</element></element>
 ```
 
 JS:
