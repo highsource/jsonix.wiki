@@ -20,17 +20,6 @@ Standard mapping style is a [[mapping style|Mapping Styles]] used by Jsonix by d
 
 # Root element
 
-Root element is mapped to the following structure:
-
-```javascript
-{
-        // Name is a qualified name of the element
-	name : { namespaceURI : ..., localPart : ..., prefix : ... },
-	// Content value
-	value : { ... }
-}
-```
-
 Example.
 
 XML:
@@ -43,26 +32,9 @@ JS:
 
 TODO
 
-# Complex type
-
-Complex type is represented by a JavaScript object. Each of the properties of the complex type is represented by a property of this object.
-
-Example.
-
-XML:
-
-```xml
-<extended><alpha>one</alpha><beta>2</beta><gamma>urn:three</gamma></extended>
-```
-
-JS:
-
-TODO
-
 # Character content
-## Value property
 
-Value property is mapped to property of the JavaScript object with the same name as declared in the mapping.
+## Value property
 
 Example.
 
@@ -114,12 +86,40 @@ JS:
 
 TODO
 
-
 ## Any attribute property
 
-Any attribute property is mapped to property of the JavaScript object with the same name as declared in the mapping
+Example.
+
+Fragment of the mapping:
+
+```javascript
+{
+	name: 'otherAttributes',
+	type: 'anyAttribute'
+}
+```
+
 # Elements
+
 ## Element property
+
+Fragment of the mapping:
+
+```javascript
+TODO
+```
+
+XML:
+
+```xml
+TODO
+```
+
+JS:
+
+```javascript
+TODO
+```
 ## Elements property
 ## Element map property
 ## Element reference property
