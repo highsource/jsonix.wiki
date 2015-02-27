@@ -2,19 +2,19 @@
 
 Standard mapping style is a [[mapping style|Mapping Styles]] used by Jsonix by default.
 
-* [[#Root element]]
+* [Root element](#root-element)
 * Character content
-  * Value property
+  * [Value property](#value-property)
 * Attributes
-  * Attribute property
-  * Any attribute property
+  * [Attribute property](#attribute-property)
+  * [Any attribute property](#any-attribute-property)
 * Elements
-  * Element property
-  * Elements property
-  * Element map property
-  * Element reference property
-  * Element references property
-  * Any element property
+  * [Element property](#element-property)
+  * [Elements property](#elements-property)
+  * [Element map property](#element-map-property)
+  * [Element reference property](#element-reference-property)
+  * [Element references property](#element-references-property)
+  * [Any element property](#any-element-property)
 
 # Root element
 # Character content
