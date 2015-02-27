@@ -14,6 +14,8 @@
     * [[Qualified Names]]
     * [[Shortcutting Structures]]
     * [[Mapping Styles]]
+      * [[Standard Mapping Style]]
+      * [[Simplified Mapping Style]]
   * [[Using Jsonix in Your JavaScript Program]]
     * [[Using Jsonix in Web Pages]]
       * [[Using Jsonix with Browserify]]
