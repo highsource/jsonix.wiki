@@ -28,7 +28,13 @@ XML:
 
 JS:
 
-TODO
+```javascript
+{
+	name : { localPart : "value", namespaceURI : "", prefix : "" },
+	value : ...
+}
+
+```
 
 # Character content
 
@@ -54,13 +60,14 @@ XML:
 
 JS:
 
-TODO
+```javascript
+{
+	value : "test"
+}
 
 # Attributes
 
 ## Attribute property
-
-Attribute property is mapped to property of the JavaScript object with the same name as declared in the mapping.
 
 Example.
 
@@ -82,7 +89,11 @@ XML:
 
 JS:
 
-TODO
+```javascript
+{
+	string : "zero"
+}
+```
 
 ## Any attribute property
 
@@ -97,6 +108,23 @@ Fragment of the mapping:
 }
 ```
 
+XML:
+
+```xml
+<anyAttribute a="a" b="b">test</anyAttribute>
+```
+
+JS:
+
+```javascript
+{
+	otherAttributes : {
+		a : "a",
+		b : "b"
+	}
+}
+```
+
 # Elements
 
 ## Element property
@@ -104,7 +132,12 @@ Fragment of the mapping:
 Fragment of the mapping:
 
 ```javascript
-TODO
+{
+	type: 'element',
+	name: 'element',
+	elementName: 'element',
+	typeInfo: 'String'
+}
 ```
 
 XML:
@@ -116,7 +149,9 @@ XML:
 JS:
 
 ```javascript
-TODO
+{
+	element : "one"
+}
 ```
 
 ## Elements property
@@ -124,7 +159,18 @@ TODO
 Fragment of the mapping:
 
 ```javascript
-TODO
+{
+	name: 'stringOrInteger',
+	collection: true,
+	elementTypeInfos: [{
+		elementName: 'string',
+		typeInfo: 'String'
+	}, {
+		elementName: 'integer',
+		typeInfo: 'Integer'
+	}],
+	type: 'elements'
+}
 ```
 
 XML:
@@ -136,7 +182,9 @@ XML:
 JS:
 
 ```javascript
-TODO
+{
+	stringOrInteger : [ "one", 2 ]
+}
 ```
 
 ## Element map property
@@ -164,7 +212,13 @@ TODO
 Fragment of the mapping:
 
 ```javascript
-TODO
+{
+	name: 'base',
+	collection: true,
+	elementName: 'base',
+	typeInfo: 'Zero.BaseType',
+	type: 'elementRef'
+}
 ```
 
 XML:
@@ -176,7 +230,15 @@ XML:
 JS:
 
 ```javascript
-TODO
+{
+	base : [ {
+		name : { localPart : "base", namespaceURI : "", prefix : "" },
+		value : {
+			alpha : "one",
+			beta : [ 2 ]
+		}
+	} ]
+}
 ```
 
 ## Element references property
@@ -184,7 +246,18 @@ TODO
 Fragment of the mapping:
 
 ```javascript
-TODO
+{
+	name: 'alphaOrBeta',
+	collection: true,
+	elementTypeInfos: [{
+		elementName: 'beta',
+		typeInfo: 'Zero.ValueType'
+	}, {
+		elementName: 'alpha',
+		typeInfo: 'Zero.ValueType'
+	}],
+	type: 'elementRefs'
+}
 ```
 
 XML:
@@ -196,7 +269,19 @@ XML:
 JS:
 
 ```javascript
-TODO
+{
+	alphaOrBeta : [ {
+		name : { localPart : "alpha", namespaceURI : "", prefix : "" },
+		value : {
+			value : "one"
+		}
+	}, {
+		name : { localPart : "beta", namespaceURI : "", prefix : "" },
+		value : {
+			value : "2"
+		}
+	} ]
+}
 ```
 
 ## Any element property
@@ -204,7 +289,12 @@ TODO
 Fragment of the mapping:
 
 ```javascript
-TODO
+{
+	name: 'any',
+	domAllowed: true,
+	typedObjectAllowed: true,
+	type: 'anyElement'
+}
 ```
 
 XML:
@@ -216,5 +306,10 @@ XML:
 JS:
 
 ```javascript
-TODO
+{
+	any : {
+		name : { localPart : "string", namespaceURI : "", prefix : "" },
+		value : "test"
+	}
+}
 ```
