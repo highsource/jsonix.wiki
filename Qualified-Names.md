@@ -3,7 +3,7 @@ In certain cases Jsonix structures have to use qualified names (*QNames* for sho
 * On the root or top-level object
 * In [[element reference|Properties#element reference property]] or [[references|Properties#element references property]] properties
 
-Qualified names are defined in the following form
+Qualified names are defined in the following form:
 
 ```javascript
 {
@@ -33,6 +33,8 @@ When marshalling you can provide the qualified name in the string form (i.e. `pr
 
 * If the prefix is known in the context, it will get resolved into the associated URI.
 * If the prefix is not known in the context, an empty namespace URI will be assumed.
+
+See also [[Configuring Namespace Prefixes]].
 
 Consider the following example. Assume we want to define a qualified name with the local part `GetRecords` and namespace URI `http://www.opengis.net/cat/csw/2.0.2`. In the full object notation this will look as follows:
 
