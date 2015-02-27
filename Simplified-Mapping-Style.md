@@ -1,6 +1,6 @@
 # Standard Mapping Style
 
-Simplified mapping style ...
+Simplified [[mapping style|Mapping Styles]] differs from the [[standard mapping style]] ...
 
 * [Root element](#root-element)
 * Elements
