@@ -61,20 +61,3 @@ In this case Jsonix will know that namespace URI `http://www.opengis.net/cat/csw
 In this case instead of the verbose object shown above you could simply write `'csw:GetRecords'`. When marshalling, Jsonix will encounter a string where it exected a qualified name and will try to parse that string as a QName, also considering the configured namespace prefixes. This way the prefix `csw` will be resoved into the namespace URI `http://www.opengis.net/cat/csw/2.0.2` and we'll get the correct qualified name.
 
 When unmarshalling, Jsonix will still return qualified names of elements (on the top-level as well as in the reference properties) as object structures by default.
-
-TODO (not implemented yet, see the issue #52).
-
-You can change this behavior with the `referenceNamesAsStrings: true` option:
-
-```
-var context = new Jsonix.Context([...], {
-   namespacePrefixes: {
-        'http://www.opengis.net/cat/csw/2.0.2': 'csw'
-   },
-   referenceNamesAsStrings: true
-});
-```
-
-In this case, you'll get string names instead of qualified name structures on unmarshalling.
-
-See the following fiddle TODO as example.
