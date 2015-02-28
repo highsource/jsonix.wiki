@@ -114,7 +114,7 @@ Fragment of the mapping:
 XML:
 
 ```xml
-<anyAttribute a="a" b="b">test</anyAttribute>
+<anyAttribute xmlns:a="urn:a" xmlns:b="urn:b" a:a="a" b:b="b">test</anyAttribute>
 ```
 
 JS:
@@ -122,8 +122,10 @@ JS:
 ```javascript
 {
 	otherAttributes : {
-		a : "a",
-		b : "b"
+		"{http://www.w3.org/2000/xmlns/}a" : "urn:a",
+		"{http://www.w3.org/2000/xmlns/}b" : "urn:b",
+		"{urn:a}a" : "a",
+		"{urn:b}b" : "b"
 	}
 }
 ```
