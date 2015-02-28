@@ -48,9 +48,9 @@ Fragment of the mapping:
 
 ```javascript
 {
-	name: 'value',
-	typeInfo: 'String',
-	type: 'value'
+	name: "value",
+	typeInfo: "String",
+	type: "value"
 }
 ```
 
@@ -78,9 +78,9 @@ Fragment of the mapping:
 
 ```javascript
 {
-	name: 'string',
-	attributeName: 'string',
-	type: 'attribute'
+	name: "string",
+	attributeName: "string",
+	type: "attribute"
 }
 ```
 
@@ -106,8 +106,8 @@ Fragment of the mapping:
 
 ```javascript
 {
-	name: 'otherAttributes',
-	type: 'anyAttribute'
+	name: "otherAttributes",
+	type: "anyAttribute"
 }
 ```
 
@@ -136,10 +136,10 @@ Fragment of the mapping:
 
 ```javascript
 {
-	type: 'element',
-	name: 'element',
-	elementName: 'element',
-	typeInfo: 'String'
+	type: "element",
+	name: "element",
+	elementName: "element",
+	typeInfo: "String"
 }
 ```
 
@@ -163,16 +163,16 @@ Fragment of the mapping:
 
 ```javascript
 {
-	name: 'stringOrInteger',
+	name: "stringOrInteger",
 	collection: true,
 	elementTypeInfos: [{
-		elementName: 'string',
-		typeInfo: 'String'
+		elementName: "string",
+		typeInfo: "String"
 	}, {
-		elementName: 'integer',
-		typeInfo: 'Integer'
+		elementName: "integer",
+		typeInfo: "Integer"
 	}],
-	type: 'elements'
+	type: "elements"
 }
 ```
 
@@ -195,19 +195,27 @@ JS:
 Fragment of the mapping:
 
 ```javascript
-TODO
+{
+	name : "element",
+	type : "elementMap",
+	key : { name : "key", type : "attribute" },
+	value : { name : "value", type : "value" }
+}
 ```
 
 XML:
 
 ```xml
-TODO
+<elementMap><element key="one">earth</element><element key="two">wind</element></elementMap>
 ```
 
 JS:
 
 ```javascript
-TODO
+{
+	one : "earth",
+	two : "wind"
+}
 ```
 
 ## Element reference property
@@ -216,11 +224,11 @@ Fragment of the mapping:
 
 ```javascript
 {
-	name: 'base',
+	name: "base",
 	collection: true,
-	elementName: 'base',
-	typeInfo: 'Zero.BaseType',
-	type: 'elementRef'
+	elementName: "base",
+	typeInfo: "Zero.BaseType",
+	type: "elementRef"
 }
 ```
 
@@ -250,16 +258,16 @@ Fragment of the mapping:
 
 ```javascript
 {
-	name: 'alphaOrBeta',
+	name: "alphaOrBeta",
 	collection: true,
 	elementTypeInfos: [{
-		elementName: 'beta',
-		typeInfo: 'Zero.ValueType'
+		elementName: "beta",
+		typeInfo: "Zero.ValueType"
 	}, {
-		elementName: 'alpha',
-		typeInfo: 'Zero.ValueType'
+		elementName: "alpha",
+		typeInfo: "Zero.ValueType"
 	}],
-	type: 'elementRefs'
+	type: "elementRefs"
 }
 ```
 
@@ -293,10 +301,10 @@ Fragment of the mapping:
 
 ```javascript
 {
-	name: 'any',
+	name: "any",
 	domAllowed: true,
 	typedObjectAllowed: true,
-	type: 'anyElement'
+	type: "anyElement"
 }
 ```
 
