@@ -12,9 +12,12 @@ the simplified mapping style just does
 { <elementName> : <elementValue> }
 ```
 
-The `<elementName>` is turned into string using the namespace prefix mapping.
+The `<elementName>` is turned into string using the [[configured namespace prefixes|Configuring namespace prefixes]].
+This also applies to the [any attribute property](#any-attribute-property).
 
 * [Root element](#root-element)
+* Attributes
+  * [Any attribute property](#any-attribute-property)
 * Elements
   * [Element reference property](#element-reference-property)
   * [Element references property](#element-references-property)
@@ -37,6 +40,40 @@ JS:
 	value : {
 		value : "test",
 		attribute : "check"
+	}
+}
+```
+
+# Attributes
+
+## Any attribute property
+
+Example.
+
+Fragment of the mapping:
+
+```javascript
+{
+	name: "otherAttributes",
+	type: "anyAttribute"
+}
+```
+
+XML:
+
+```xml
+<anyAttribute xmlns:a="urn:a" xmlns:b="urn:b" a:a="a" b:b="b">test</anyAttribute>
+```
+
+JS:
+
+```javascript
+{
+	otherAttributes : {
+		"xmlns:a" : "urn:a",
+		"xmlns:b" : "urn:b",
+		"a:a" : "a",
+		"b:b" : "b"
 	}
 }
 ```
