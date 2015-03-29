@@ -11,7 +11,11 @@ var MyModule = {
     typeInfos: [ /*...*/ ],
     // Array of element mappings declared by the module, optional
     elementInfos: [ /*...*/ ],
+    // Target namespace, optional
+    // Defaults to defaultElementNamespaceURI (if provided) or ''
+    targetNamespace: 'http://www.mymodule.org',
     // Default namespace URI for elements, optional
+    // Defaults to targetNamespace (if provided) or ''
     defaultElementNamespaceURI: 'http://www.mymodule.org/elements',
     // Default namespace URI for attributes, optional
     defaultElementNamespaceURI: 'http://www.mymodule.org/attributes'
@@ -104,6 +108,12 @@ The mapping above basicaly says that `<purchaseOrder .../>` element should be pr
 
 See the [element declarations](#element-declarations) section for more information.
 
+### Target namespace
+
+You can provide a target namespace using the `targetNamespace` attribute. This namespace will be used as default namespace for XML type names.
+
+If `defaultElementNamespaceURI` is not provided, it will default to `targetNamespace` (if it is provided), otherwise to `''`.
+ 
 ### Default element and attribute namespaces
 
 Element an attribute names can be declared using simple strings, for instance `elementName: 'comment'`. If you use namespaces (I hope you do), you can the use the `defaultElementNamespaceURI` or `defaultAttributeNamespaceURI` to declare the namespace for such names. Consider the following example of the mapping.
