@@ -16,6 +16,7 @@
     * [[Mapping Styles]]
       * [[Standard Mapping Style]]
       * [[Simplified Mapping Style]]
+    * [[xsi:type Support]]
   * [[Using Jsonix in Your JavaScript Program]]
     * [[Using Jsonix in Web Pages]]
       * [[Using Jsonix with Browserify]]
