@@ -26,3 +26,4 @@
   * [[Generating Mappings from XML Schemas]]
 * [[Sample Projects]]
 * [[Fiddles]]
+* [[Support]]
