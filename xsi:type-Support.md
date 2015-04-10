@@ -53,7 +53,11 @@ var Mappings = {
 XML:
 
 ```xml
-<Expression xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="And"><Expression xsi:type="Literal">a</Expression><Expression xsi:type="Literal">b</Expression></Expression>
+<Expression xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:type="And">
+	<Expression xsi:type="Literal">a</Expression>
+	<Expression xsi:type="Literal">b</Expression>
+</Expression>
 ```
 JSON:
 
