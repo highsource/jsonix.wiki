@@ -89,5 +89,7 @@ JSON:
 `xsi:type` support is turned on by default. You can turn `xsi:type` support off using the `supportXsiType : false` option:
 
 ```javascript
-var context = new Jsonix.Context([GH70], { supportXsiType : false });
+var context = new Jsonix.Context(mappings, { supportXsiType : false });
 ```
+
+Turning `xsi:type` may give some performance gain as Jsonix does not have to check the `xsi:type` attribute on every XML element it processes.
