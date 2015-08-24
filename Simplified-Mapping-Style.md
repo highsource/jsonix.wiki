@@ -15,6 +15,8 @@ the simplified mapping style just does
 The `<elementName>` is turned into string using the [[configured namespace prefixes|Configuring namespace prefixes]].
 This also applies to the [any attribute property](#any-attribute-property).
 
+**Important note.** Make sure to [[configure|Configuring namespace prefixes]] the namespace prefixes you use in property names. Otherwise you'll get `Element [my:element] is not known in this context.` kind of errors when trying to marshall.
+
 * [Root element](#root-element)
 * Attributes
   * [Any attribute property](#any-attribute-property)
