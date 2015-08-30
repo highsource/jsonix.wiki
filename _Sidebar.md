@@ -23,6 +23,7 @@
       * [[Using Jsonix with Browserify]]
       * [[Using Jsonix with RequireJS]]
     * [[Using Jsonix in Node.js Programs]]
+  * [[JSON Schema Validation]]
   * [[Generating Mappings from XML Schemas]]
 * [[Sample Projects]]
 * [[Fiddles]]
