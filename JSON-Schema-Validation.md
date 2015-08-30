@@ -21,7 +21,7 @@ This means that you'll need a validator which has good support for external sche
 
 After some testing, I highly recommend [AJV](https://github.com/epoberezkin/ajv) which is highly complying JSON Schema validator which also provides very good support for external schemas.
 
-# Validating JSON using [AJV](https://github.com/epoberezkin/ajv) and generated JSON Schemas
+# Validating JSON using [AJV](https://github.com/epoberezkin/ajv) and the generated JSON Schemas
 
 Assume we compile the Purchase Order schema and turn on JSON Schema generation using the `-generateJsonSchema` command-line option:
 
