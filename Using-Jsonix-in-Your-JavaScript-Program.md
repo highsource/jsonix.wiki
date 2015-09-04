@@ -69,24 +69,7 @@ Note that Jsonix still works in node.js and in browser without RequireJS.
 
 ## Installing Jsonix in node.js
 
-Install:
-
-```
-npm install jsonix
-```
-
-Or add to dependencies of your package:
-
-```
-{
-	"name": "mypackage",
-	// ...
-	"dependencies": {
-		"jsonix": "~<VERSION>",
-		// ...
-	}
-}
-```
+See [Using Jsonix in Node.js Programs].
 
 ## Using Jsonix
 
@@ -173,4 +156,3 @@ unmarshaller.unmarshalFile(fileName,
 At the moment, the file will be loaded as a string, then parsed into DOM document and finally unmarshalled from the parsed document.
 
 The optional argument `options` is passed directly to the `fs.readFile(...)` call. See [node.js FileSystem API](http://nodejs.org/api/fs.html).
-
