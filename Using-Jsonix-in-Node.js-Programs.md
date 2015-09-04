@@ -69,3 +69,35 @@ var myNewElement = {
 var marshaller = context.createMarshaller();
 console.log(marshaller.marshalString(myNewElement));
 ```
+
+If you get an error like
+
+```
+/Users/johncarlson/Source/x3djson/mappings/x3djson.jsonschema:3
+    "id":"#",
+        ^
+SyntaxError: Unexpected token :
+    at exports.runInThisContext (vm.js:53:16)
+    at Module._compile (module.js:413:25)
+    at Object.Module._extensions..js (module.js:448:10)
+    at Module.load (module.js:355:32)
+    at Function.Module._load (module.js:310:12)
+    at Module.require (module.js:365:17)
+    at require (module.js:384:17)
+    at Object.<anonymous> (/Users/johncarlson/Source/x3djson/js/generatex3djson.js:2:21)
+    at Module._compile (module.js:430:26)
+    at Object.Module._extensions..js (module.js:448:10)
+```
+
+You are probably including the JSON and not the JS schema mappings.
+
+If you get an error like:
+
+```
+/Users/johncarlson/Source/x3djson/node_modules/xmlhttprequest/lib/XMLHttpRequest.js:292
+        throw "Protocol not supported.";
+        ^
+Protocol not supported.
+```
+
+It's likely you need to use unmarshallFile instead of unmarshallURL.
