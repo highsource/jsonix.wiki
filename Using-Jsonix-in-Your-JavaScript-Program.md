@@ -69,7 +69,7 @@ Note that Jsonix still works in node.js and in browser without RequireJS.
 
 ## Installing Jsonix in node.js
 
-See [Using Jsonix in Node.js Programs].
+See [[Using Jsonix in Node.js Programs]].
 
 ## Using Jsonix
 
