@@ -84,7 +84,7 @@ Consider the following collection property declaration:
     type: 'element',
     name: 'data',
     elementName: 'content',
-    collection : true
+    collection: true
 }
 ```
 
@@ -114,6 +114,16 @@ Note that this is different from [deriving types by list](#deriving-simple-types
 <root>
     <content>one two three</content>
 </root>
+```
+
+You can also specify `required` as well as `minOccurs` and `maxOccurs` (for collection properties) to provide more metadata on the cardinality of the property. Jsonix does not use these values at the moment.
+
+```
+{
+   required: true,
+   minOccurs: 5,
+   maxOccurs: 10
+}
 ```
 
 #### Mixed properties
@@ -1288,4 +1298,3 @@ Since we have declared global elements `string` and `value` in our module, these
 ```
 
 [Fiddle](http://jsfiddle.net/lexi/F2Hj6/).
-
