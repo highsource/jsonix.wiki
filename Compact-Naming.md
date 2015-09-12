@@ -75,7 +75,10 @@ The following sections list compact names corresponding to the full names as wel
 |`name`|`n`||Name of the property|
 |`defaultElementNamespaceURI`|`dens`|`defaultElementNamespaceURI` of the class|Default namespace URI for elements|
 |`defaultAttributeNamespaceURI`|`dans`|`defaultAttributeNamespaceURI` of the class|Default namespace URI for attributes|
+|`required`|`rq`|`false`|Whether this is a required property|
 |`collection`|`col`|`false`|Whether this is a collection property|
+|`minOccurs`|`mno`|`1`|Minimum number of elements in the collection|
+|`maxOccurs`|`mxo`|`null` for unbounded|Maximum number of elements in the collection|
 |`type`|`t`|`'element'`|Property type|
 
 Mapping properties above apply to all properties.
