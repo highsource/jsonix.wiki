@@ -116,7 +116,7 @@ If `defaultElementNamespaceURI` is not provided, it will default to `targetNames
  
 ### Default element and attribute namespaces
 
-Element an attribute names can be declared using simple strings, for instance `elementName: 'comment'`. If you use namespaces (I hope you do), you can the use the `defaultElementNamespaceURI` or `defaultAttributeNamespaceURI` to declare the namespace for such names. Consider the following example of the mapping.
+Element and attribute names can be declared using simple strings, for instance `elementName: 'comment'`. If you use namespaces (I hope you do), you can the use the `defaultElementNamespaceURI` or `defaultAttributeNamespaceURI` to declare the namespace for such names. Consider the following example of the mapping.
 
 ```
 var Qualified = {
