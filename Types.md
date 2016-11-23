@@ -274,7 +274,7 @@ var MyModule = {
 
 [Fiddle](http://jsfiddle.net/lexi/hDLKF).
 
-You can also override built-in types by registering an own type with the same name. For instance, if you register a type with `name:'DateTime'`, this will override the default `DateTime` type. See [this issue](#48) for example.
+You can also override built-in types by registering an own type with the same name. For instance, if you register a type with `name:'DateTime'`, this will override the default `DateTime` type. See [this issue](https://github.com/highsource/jsonix/issues/48) for example.
 
 ### Complex types
 
