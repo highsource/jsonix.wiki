@@ -251,7 +251,10 @@ Property declaration syntax:
     name: 'data',
 
     // Type of the property
-    typeInfo: 'Double'
+    typeInfo: 'Double',
+
+    // Whether the property should be marshalled as a CDATA section (false by default)
+    asCDATA: false
 }
 ```
 
